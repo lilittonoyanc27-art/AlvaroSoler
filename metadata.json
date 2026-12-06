@@ -1,0 +1,6 @@
+{
+  "name": "Álvaro Soler — El Camino | Español B1–C1",
+  "description": "Plataforma interactiva de aprendizaje de español (B1–C1) basada en la entrevista real con Álvaro Soler, con subtítulos sincronizados, traducción al armenio, laboratorio de gramática, 18 juegos, práctica oral con IA y examen final.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
